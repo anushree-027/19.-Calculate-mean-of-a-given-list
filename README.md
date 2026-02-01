@@ -1,0 +1,1 @@
+# 19.-Calculate-mean-of-a-given-list
